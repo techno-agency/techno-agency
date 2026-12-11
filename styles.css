@@ -216,13 +216,26 @@ ul.checks li::before{content:"";flex:0 0 auto;width:19px;height:19px;margin-top:
 .pkg-alt-link{display:block;text-align:center;margin-top:10px;font-size:13px;font-weight:600;color:var(--gold-dark);text-decoration:none}
 .pkg-alt-link:hover{text-decoration:underline}
 
-/* addon dashed box */
-.addon-banner{margin-top:24px;background:var(--surface);border:1.5px dashed var(--line-2);border-radius:var(--radius);padding:22px 26px;display:grid;grid-template-columns:1fr 1.6fr;gap:22px;align-items:center;box-shadow:var(--shadow-sm)}
-.addon-banner h3{margin:0;font-size:17px;line-height:1.45;color:var(--ink)}
-.addon-banner p{margin:0;font-size:14.8px;color:var(--ink-2);line-height:1.7}
-.addon-banner strong{color:var(--ink)}
+/* content support addon card */
+.addon-card{margin-top:28px;background:var(--surface-2);border:1px solid var(--line-2);border-top:3px solid var(--gold);border-radius:var(--radius);padding:28px;box-shadow:var(--shadow-sm)}
+.addon-head{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;flex-wrap:wrap;padding-bottom:20px;border-bottom:1px solid var(--line)}
+.addon-kicker{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-dark);font-weight:700}
+.addon-head h3{font-family:"Playfair Display",serif;font-size:23px;line-height:1.3;margin:6px 0 0;color:var(--ink)}
+.addon-sub{margin:0;font-size:14.5px;color:var(--muted);max-width:460px;line-height:1.6}
+.addon-opts{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.addon-opt{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:8px}
+.addon-opt.featured{border:1.5px solid var(--gold-2);background:linear-gradient(180deg,color-mix(in srgb, var(--gold-soft) 45%, transparent),var(--surface))}
+.addon-opt-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.addon-opt-name{font-weight:700;font-size:15.5px;color:var(--ink)}
+.addon-opt-badge{font-size:11px;font-weight:700;padding:3px 9px;border-radius:999px;background:var(--charcoal);color:#F3DFA8;white-space:nowrap}
+.addon-opt-price{font-family:"Playfair Display",serif;font-size:28px;font-weight:700;line-height:1.1;color:var(--ink)}
+.addon-opt p{margin:2px 0 6px;font-size:14.2px;color:var(--ink-2);line-height:1.6;flex:1}
+.addon-opt-cta{display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-size:13.8px;font-weight:700;color:var(--gold-dark);min-height:36px}
+.addon-opt-cta:hover{text-decoration:underline}
 @media(max-width:760px){
-  .addon-banner{grid-template-columns:1fr;gap:10px;padding:18px 20px}
+  .addon-card{padding:20px 18px}
+  .addon-head h3{font-size:20px}
+  .addon-opts{grid-template-columns:1fr}
 }
 
 /* services table -> cards */
