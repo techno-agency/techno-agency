@@ -44,8 +44,8 @@
   }
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:"Be Vietnam Pro",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Be Vietnam Pro",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:clip}
 a{color:inherit}
 img{max-width:100%;display:block}
 button,[role="button"],a.btn,nav a{min-height:44px}
@@ -103,6 +103,7 @@ button,[role="button"],a.btn,nav a{min-height:44px}
 /* ---------- hero ---------- */
 .hero{padding:34px 0 6px}
 .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+.hero-grid > *,.pkgs > *,.pkgs-3 > *,.eco-grid > *,.steps > *{min-width:0}
 @media(max-width:920px){.hero-grid{grid-template-columns:1fr;gap:34px}}
 .hero-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:11.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-dark);font-weight:700;border:1px solid var(--line-2);border-radius:999px;padding:7px 14px;background:var(--surface)}
 .hero h1{font-family:"Playfair Display",serif;font-weight:600;font-size:clamp(31px,4.5vw,50px);line-height:1.16;margin:18px 0 0;letter-spacing:.01em}
@@ -118,9 +119,9 @@ button,[role="button"],a.btn,nav a{min-height:44px}
 .dot{width:6px;height:6px;border-radius:50%;background:var(--gold);flex:0 0 auto}
 
 /* maps & visual mockups */
-.mock-wrap{position:relative}
-.mock{background:var(--surface-2);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);overflow:hidden}
-.mock-bar{display:flex;align-items:center;gap:10px;padding:14px 16px;border-bottom:1px solid var(--line);background:var(--surface)}
+.mock-wrap{position:relative;min-width:0;max-width:100%}
+.mock{background:var(--surface-2);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);overflow:hidden;max-width:100%}
+.mock-bar{display:flex;align-items:center;gap:10px;padding:14px 16px;border-bottom:1px solid var(--line);background:var(--surface);min-width:0}
 .mock-search{flex:1;display:flex;align-items:center;gap:9px;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:9px 14px;font-size:14px;color:var(--ink-2);font-weight:600;min-width:0}
 .mock-search svg{flex:0 0 auto}
 .mock-search span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
